@@ -1,0 +1,98 @@
+# Созданные файлы приложений
+*.apk
+*.ap_
+*.aab
+
+# Файлы для виртуальной машины ART/Dalvik
+*.Декс
+
+# Java-классовые файлы
+*.класс
+
+# Сгенерированные файлы
+бункер/
+информация/
+вне/
+
+# Файлы Gradle
+.gradle/
+
+# Файлы Kotlin
+.kotlin/
+
+# Файлы подписи
+.подписание/
+
+# Локальный конфигурационный файл (путь к sdk и т.д.)
+local.properties
+
+# Папка Proguard, сгенерированная Eclipse
+Proguard/
+
+# Файлы журналов
+*.журнал
+
+# Android Studio
+/строить/
+/*/строить/
+/*/local.properties
+/*/вне
+/*/*/строить
+/*/*/производство
+Захватывает/
+.навигация/
+*.ipr
+*~
+*.swp
+
+# Файлы Keystore
+*.jks
+*.keystore
+
+# Google Services (например, API или Firebase)
+google-services.json
+
+# Патч для Android
+gen-external-apklibs
+
+# Внешняя нативная папка сборки, сгенерированная в Android Studio 2.2 и более поздних версиях
+.externalNativeBuild
+
+# NDK
+OBJ/
+
+# IntelliJ IDEA
+*.iml
+*.iws
+/вне/
+
+# Пользовательские конфигурации
+.идея/
+
+# Наследственные файлы проекта Eclipse
+.classpath
+.проект
+.cproject
+.Параметры/
+
+# Мобильные инструменты для Java (J2ME)
+.mtj.tmp/
+
+# Файлы пакета #
+*.война
+*.ухо
+
+# журналы сбоев виртуальных машин (Ссылка: http://www.java.com/en/download/help/error_hotspot.xml)
+hs_err_pid*
+
+# плагин mpeltonen/sbt-idea
+.idea_modules/
+
+# Плагин JIRA
+atlassian-ide-plugin.xml
+
+# Плагин Crashlytics (для Android Studio и IntelliJ)
+com_crashlytics_export_strings.xml
+crashlytics.properties
+crashlytics-build.properties
+Fabric.properties
